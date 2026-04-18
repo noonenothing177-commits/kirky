@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1a1a2e;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #e0e0e0;
+  padding: 20px;
+}
+
+#game-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 0 24px;
+  user-select: none;
+}
+
+#hud {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 14px;
+  align-items: baseline;
+}
+
+.hud-item {
+  text-align: center;
+}
+
+.hud-label {
+  font-size: 11px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 2px;
+}
+
+.hud-val {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1;
+}
+
+#canvas-wrap {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #16213e;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+canvas {
+  display: block;
+  cursor: pointer;
+}
+
+#knife-tray {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+  justify-content: center;
+  min-height: 32px;
+  align-items: flex-end;
+}
+
+.k-pip {
+  width: 8px;
+  height: 30px;
+  border-radius: 4px;
+  background: #d0d0d8;
+  transition: opacity 0.2s;
+}
+
+.k-pip.used {
+  opacity: 0.15;
+}
+
+#msg {
+  margin-top: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #e0e0e0;
+  min-height: 24px;
+  text-align: center;
+}
+
+#btn {
+  margin-top: 14px;
+  padding: 10px 32px;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 8px;
+  background: transparent;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  color: #e0e0e0;
+  cursor: pointer;
+  font-family: inherit;
+  display: none;
+  transition: background 0.15s ease;
+}
+
+#btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+#btn:active {
+  transform: scale(0.98);
+}
+
+
+
+h1 {
+    color: red;
+    float: left;
+    float: top;
+}
